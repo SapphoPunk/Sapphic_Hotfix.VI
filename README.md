@@ -1,7 +1,7 @@
 # Leonida's Sapphic Hotfix ✁🧡🤍🩷✃
 > We are long overdue for a romantic WLW criminal takeover
 
-Patch notes: Jason Duval has been replaced with Jay Duval, keeping everything else unchanged. Enjoy Leonida's most bloody, psychotic, gay as fuck love story
+Patch notes: Jason Duval has been replaced with Jay Duval. Enjoy Leonida's most bloody, psychotic, gay as fuck love story
 
 # Goals and Current Development
 
